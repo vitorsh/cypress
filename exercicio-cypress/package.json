@@ -1,0 +1,12 @@
+{
+  "name": "exercicio-cypress-ebac",
+  "version": "1.0.0",
+  "description": "Projeto de testes Cypress - Agenda de Contatos EBAC",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0"
+  }
+}
